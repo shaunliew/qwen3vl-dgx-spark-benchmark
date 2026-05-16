@@ -1,5 +1,7 @@
 # Qwen3-VL DGX Spark Benchmark
 
+[Blog Link](https://shaunliew.hashnode.dev/running-qwen3-vl-on-dgx-spark-transformers-vs-vllm-vs-sglang)
+
 Inference benchmarks for **Qwen3-VL-8B-Instruct** on NVIDIA DGX Spark across three serving frameworks: HuggingFace Transformers, vLLM, and SGLang. Same model, same dataset, same GPU. Only the serving stack changes. Startup, container pull, and model load are excluded; only post-ready inference is timed.
 
 ## Contents
