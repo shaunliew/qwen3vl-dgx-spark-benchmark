@@ -1,0 +1,30 @@
+{
+  "dataset": "MMMU/MMMU",
+  "split": "validation",
+  "count": 20,
+  "prompt": "Describe the image and answer the question briefly.",
+  "subjects": [
+    "Accounting",
+    "Agriculture",
+    "Architecture_and_Engineering",
+    "Art",
+    "Art_Theory",
+    "Basic_Medical_Science",
+    "Biology",
+    "Chemistry",
+    "Clinical_Medicine",
+    "Computer_Science",
+    "Design",
+    "Diagnostics_and_Laboratory_Medicine",
+    "Economics",
+    "Electronics",
+    "Energy_and_Power",
+    "Finance",
+    "Geography",
+    "History",
+    "Literature",
+    "Manage"
+  ],
+  "samples_file": "samples.jsonl",
+  "images_dir": "images"
+}

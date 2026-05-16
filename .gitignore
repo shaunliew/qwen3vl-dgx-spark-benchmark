@@ -1,0 +1,19 @@
+# Internal planning and AI assistant files — not useful for public readers
+PLAN.md
+CLAUDE.md
+
+# Claude Code session data — contains local machine paths, never commit
+.claude/
+
+# Local environment — contains your LOCAL_MODEL_PATH, never commit secrets
+.env
+
+# Model weights — too large for GitHub, downloaded separately
+model/
+
+# Benchmark results — run the scripts yourself to generate these
+results/
+
+# Python cache
+__pycache__/
+*.pyc
